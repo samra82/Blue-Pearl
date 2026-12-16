@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="400" height="260">
+  <defs>
+    <!-- Purple gradients -->
+    <linearGradient id="topGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#5a4d80"/>
+      <stop offset="100%" stop-color="#2f2740"/>
+    </linearGradient>
+
+    <linearGradient id="sideGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#3d3153"/>
+      <stop offset="100%" stop-color="#241b33"/>
+    </linearGradient>
+
+    <!-- Pink 3D base -->
+    <linearGradient id="pinkSideGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffc2d1"/>
+      <stop offset="100%" stop-color="#ff6f91"/>
+    </linearGradient>
+
+    <linearGradient id="pinkTopGrad" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ffd6e0"/>
+      <stop offset="100%" stop-color="#ff9fb5"/>
+    </linearGradient>
+
+    <!-- Shadow -->
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#ff7f9e" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Pink 3D Base Side Wall -->
+  <path d="M20,160 a130,28 0 0,0 260,0 v30 a130,28 0 0,1 -260,0 z"
+        fill="url(#pinkSideGrad)"/>
+
+  <!-- Pink 3D Base Top -->
+  <ellipse cx="150" cy="160" rx="130" ry="28" fill="url(#pinkTopGrad)" />
+
+  <!-- Purple Side wall with subtle inward curve (sitting on pink base) -->
+  <path d="M30,110
+           a120,30 0 0,0 240,0
+           C260,145 210,158 150,160
+           C90,158 40,145 30,110
+           z"
+        fill="url(#sideGrad)" />
+
+  <!-- Purple Top surface -->
+  <ellipse cx="150" cy="110" rx="120" ry="30" fill="url(#topGrad)"/>
+
+  <!-- Purple highlight -->
+  <ellipse cx="150" cy="106" rx="110" ry="24" fill="white" opacity="0.05"/>
+</svg>

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "keen-slider/keen-slider.min.css";
+
+:root {
+ --background: #001F3F;  /* Navy blue background */
+  --foreground: #F1F5F9;  /* Soft light text (near white) */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-poppins: var(--font-poppins);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #001F3F;  
+  --foreground: #F1F5F9;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "poppins";
+}
+
+/* Autofill background fix */
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px white inset !important; /* white bg rakho */
+  -webkit-text-fill-color: black !important; /* text ka color black */
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Dark mode agar chahiye */
+.dark input:-webkit-autofill,
+.dark textarea:-webkit-autofill,
+.dark select:-webkit-autofill {
+   -webkit-box-shadow: 0 0 0px 1000px white inset !important; /* white bg rakho */
+  -webkit-text-fill-color: black !important; /* text ka color black */
+}
+
+input:focus, textarea:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: #00E6E6 !important;
+}
+
+
+@keyframes parallax {
+  0% { transform: translateX(0) translateY(0) rotate(0deg); }
+  50% { transform: translateX(-20px) translateY(-5px) rotate(5deg); }
+  100% { transform: translateX(0) translateY(0) rotate(0deg); }
+}
+
+.animate-parallax {
+  animation: parallax 12s ease-in-out infinite;
+}
+
+/* make scrollbar invisible but keep scroll functionality */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* floating planet animation */
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* slow background pan animation */
+@keyframes pan {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 0%; }
+}
+.bg-pan {
+  animation: pan 60s linear infinite;
+}
