@@ -159,9 +159,3 @@ npm run deploy    # Deploy the Studio
 4. Eligible threshold badges and configured lesson badges are recorded for that Clerk user.
 5. The dashboard reads `/api/progress` and renders that user's recorded badges, including Sanity badge artwork where configured.
 
-## Notes
-
-- The lesson map always reserves ten numbered positions. Published lessons are clickable; empty positions show a lock and an unavailable-lesson message.
-- The dashboard profile/progress chart still contains presentation/demo values; earned badge records are loaded from the user's saved data.
-- The two applications have separate dependencies and should be installed and run from their respective folders.
-
