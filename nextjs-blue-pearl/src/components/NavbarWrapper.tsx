@@ -15,9 +15,6 @@ export default function NavbarWrapper() {
 
   if (isAuthPage) return null;
 
-  // Jab tak user load ho raha ho tab kuch bhi na dikhaye (flash avoid)
-  if (!isLoaded) return null;
-
-  // Agar user signed in hai to NavbarAfterAuth dikhaye warna normal Navbar
-  return isSignedIn ? <NavbarAfterAuth /> : <Navbar />;
+  // Keep the public navigation available if Clerk is slow or unreachable.
+  return isLoaded && isSignedIn ? <NavbarAfterAuth /> : <Navbar />;
 }
