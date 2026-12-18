@@ -66,7 +66,7 @@ export function NavbarAfterAuth(): JSX.Element {
 
         {/* User Button (Clerk) */}
         <div className="hidden md:flex items-center gap-3">
-          <UserButton afterSignOutUrl="/" />
+          <UserButton />
         </div>
 
         {/* Mobile Menu Button */}
@@ -111,7 +111,7 @@ export function NavbarAfterAuth(): JSX.Element {
 
           {/* Mobile User Button */}
           <div className="flex flex-col items-center py-4 w-full">
-            <UserButton afterSignOutUrl="/" />
+            <UserButton />
           </div>
         </motion.div>
       )}
